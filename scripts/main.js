@@ -20,34 +20,44 @@ document.addEventListener('DOMContentLoaded', () => {
       requestAnimationFrame(raf);
     }
     requestAnimationFrame(raf);
+  }
 
-    // Coordinate navigation link clicks with Lenis
-    document.querySelectorAll('.nav-link, .scroll-down-indicator, .btn-nav-cta, a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function (e) {
-        if (this.getAttribute('target') === '_blank') {
-          return;
-        }
-        const href = this.getAttribute('href');
-        if (href.startsWith('#') && href !== '#') {
-          e.preventDefault();
-          const target = document.querySelector(href);
-          if (target) {
+  // 2b. Coordinate navigation link clicks (Lenis + fallback smooth scrolling)
+  document.querySelectorAll('.nav-link, .dropdown-item, .scroll-down-indicator, .btn-nav-cta, a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      if (this.getAttribute('target') === '_blank') {
+        return;
+      }
+      const href = this.getAttribute('href');
+      if (href && href.startsWith('#') && href !== '#') {
+        e.preventDefault();
+        const target = document.querySelector(href);
+        if (target) {
+          if (typeof lenis !== 'undefined' && lenis) {
             lenis.scrollTo(target, { offset: -80 });
-            // Close mobile menu if open
-            const navMenu = document.getElementById('nav-menu');
-            if (navMenu.classList.contains('open')) {
-              navMenu.classList.remove('open');
-              const icon = document.querySelector('#menu-toggle i');
-              if (icon && typeof lucide !== 'undefined') {
-                icon.setAttribute('data-lucide', 'menu');
-                lucide.createIcons();
-              }
+          } else {
+            // Fallback standard smooth scroll
+            const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - 80;
+            window.scrollTo({
+              top: targetPosition,
+              behavior: 'smooth'
+            });
+          }
+          
+          // Close mobile menu if open
+          const navMenu = document.getElementById('nav-menu');
+          if (navMenu && navMenu.classList.contains('open')) {
+            navMenu.classList.remove('open');
+            const icon = document.querySelector('#menu-toggle i');
+            if (icon && typeof lucide !== 'undefined') {
+              icon.setAttribute('data-lucide', 'menu');
+              lucide.createIcons();
             }
           }
         }
-      });
+      }
     });
-  }
+  });
 
   // 3. HEADER SCROLL EFFECT & PROGRESS BAR
   const header = document.getElementById('site-header');

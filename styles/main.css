@@ -3767,22 +3767,35 @@ img {
     gap: 1.5rem;
   }
 
-  /* Capabilities tabs scroll */
+  /* Capabilities tabs grid layout on mobile */
   .tabs-nav {
-    justify-content: flex-start;
-    padding-bottom: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+    border-radius: 12px;
+    gap: 0.5rem;
+    padding: 0.5rem;
+    background-color: rgba(15, 23, 42, 0.04);
+    margin-bottom: 2.5rem;
   }
 
   .tab-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.8rem 0.5rem;
+    border-radius: 8px;
+    white-space: normal;
+    text-align: center;
     font-size: 0.85rem;
-    padding: 0.65rem 1rem;
-    white-space: nowrap;
   }
 
-  /* Slider arrows slightly smaller */
+  .tab-btn.active::after {
+    display: none; /* Hide bottom line decorator on mobile for grid layout */
+  }
+
+  /* Hide slider arrows on mobile to prevent overlapping content and accidental clicks */
   .slider-arrow {
-    width: 42px;
-    height: 42px;
+    display: none !important;
   }
 
   /* Highlight items */
