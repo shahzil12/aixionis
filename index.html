@@ -1,0 +1,1126 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Aixionis | Industrial Electrical Supply, Automation & Commissioning
+  </title>
+  <meta name="description"
+    content="AIXIONIS is a trusted partner for comprehensive electrical supply, industrial automation, and advanced personal protection systems (PPS). Powered by NETA-certified expertise." />
+
+  <!-- SEO Tags -->
+  <meta property="og:title" content="Aixionis | Industrial Electrical Supply, Automation & Commissioning" />
+  <meta property="og:description"
+    content="With offices in USA, Canada, and Saudi Arabia, Aixionis delivers premium electrical distribution, PLC/SCADA automation, and wearable safety systems." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Chart.js CDN for live SCADA telemetry graph -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+  <!-- Skip Navigation Link (Accessibility) -->
+  <a href="#about" class="skip-link">Skip to main content</a>
+
+  <!-- Custom Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress"></div>
+
+  <!-- Header & Navigation -->
+  <header id="site-header" class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo-wrap" id="nav-logo">
+        <img src="assets/Logo_New_Transparent.png" alt="Aixionis Logo" class="brand-logo-img" />
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#capabilities" class="nav-link">Capabilities</a>
+        <div class="nav-dropdown">
+          <a href="#" class="nav-link dropdown-toggle">
+            Operations <i data-lucide="chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#usa-operations" class="dropdown-item">USA Operations</a>
+            <a href="#canada-operations" class="dropdown-item">Canada Operations</a>
+            <a href="#jeddah-operations" class="dropdown-item">Middle East Operations</a>
+          </div>
+        </div>
+        <a href="#pps-system" class="nav-link">PPS Safety</a>
+        <a href="#live-scada" class="nav-link">SCADA Dashboard</a>
+        <a href="#offices" class="nav-link">Global Presence</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#live-scada" class="btn btn-nav-cta">
+          <span class="pulse-dot"></span>
+          Live SCADA
+        </a>
+        <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="nav-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    <!-- Hero Slider Section -->
+    <section id="hero" class="hero-section">
+      <div class="slider-container" id="hero-slider">
+        <!-- Slide 1: USA Office -->
+        <div class="slide active" data-slide="0">
+          <div class="slide-bg" style="
+              background-image:
+                linear-gradient(rgba(10, 15, 24, 0.4), rgba(10, 15, 24, 0.9)),
+                url('assets/hero-usa.png');
+            "></div>
+          <div class="container hero-slide-container">
+            <div class="slide-content">
+              <div class="badge">USA OPERATIONS</div>
+              <h1 class="hero-title animate-text">
+                Global Electrical & <br /><span class="glow-text">Automation Excellence</span>
+              </h1>
+              <p class="hero-desc animate-text">
+                Headquartered in Sugar Land, Texas, we power the infrastructure
+                that powers the world. Delivering high-voltage systems and smart
+                automation diagnostics across North America.
+              </p>
+              <div class="hero-actions animate-text">
+                <a href="#capabilities" class="btn btn-primary">Our Offerings</a>
+                <a href="#contact" class="btn btn-secondary">Connect with USA Office</a>
+              </div>
+            </div>
+            <div class="office-location-card">
+              <i data-lucide="map-pin" class="location-icon"></i>
+              <div>
+                <h4>Texas Office</h4>
+                <p>14322 Sandy Ripple Court, Sugar Land, Texas, USA</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2: Canada Office -->
+        <div class="slide" data-slide="1">
+          <div class="slide-bg" style="
+              background-image:
+                linear-gradient(rgba(10, 15, 24, 0.4), rgba(10, 15, 24, 0.9)),
+                url('assets/hero-canada.png');
+            "></div>
+          <div class="container hero-slide-container">
+            <div class="slide-content">
+              <div class="badge">CANADA OPERATIONS</div>
+              <h1 class="hero-title animate-text">
+                Industrial Systems & <br /><span class="glow-text">Commissioning Services</span>
+              </h1>
+              <p class="hero-desc animate-text">
+                Operating from Edmonton, Canada. NETA-certified engineers
+                executing complex testing, safety compliance validation, and
+                grid commissioning for low-to-medium voltage classes.
+              </p>
+              <div class="hero-actions animate-text">
+                <a href="#capabilities" class="btn btn-primary">Testing Services</a>
+                <a href="#contact" class="btn btn-secondary">Connect with Canada Office</a>
+              </div>
+            </div>
+            <div class="office-location-card">
+              <i data-lucide="map-pin" class="location-icon"></i>
+              <div>
+                <h4>Edmonton Office</h4>
+                <p>10043 - 108 Street NW, Edmonton, Canada</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3: Saudi Arabia Office -->
+        <div class="slide" data-slide="2">
+          <div class="slide-bg" style="
+              background-image:
+                linear-gradient(rgba(10, 15, 24, 0.4), rgba(10, 15, 24, 0.9)),
+                url('assets/hero-saudi.png');
+            "></div>
+          <div class="container hero-slide-container">
+            <div class="slide-content">
+              <div class="badge">MIDDLE EAST OPERATIONS</div>
+              <h1 class="hero-title animate-text">
+                Future-Ready SCADA & <br /><span class="glow-text">AI Safety Solutions</span>
+              </h1>
+              <p class="hero-desc animate-text">
+                Serving large-scale infrastructure in Jeddah, Saudi Arabia.
+                Deploying integrated Personal Protection Systems (PPS) and
+                remote supervisory telemetry for automated operations.
+              </p>
+              <div class="hero-actions animate-text">
+                <a href="#live-scada" class="btn btn-primary">Simulate Dashboard</a>
+                <a href="#contact" class="btn btn-secondary">Connect with Jeddah Office</a>
+              </div>
+            </div>
+            <div class="office-location-card">
+              <i data-lucide="map-pin" class="location-icon"></i>
+              <div>
+                <h4>Jeddah Office</h4>
+                <p>
+                  3340 Quartz Building, Al Cornish St, Ash Shati, Jeddah, KSA
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Indicators -->
+      <div class="slider-indicators">
+        <button class="indicator active" data-go="0"></button>
+        <button class="indicator" data-go="1"></button>
+        <button class="indicator" data-go="2"></button>
+      </div>
+
+      <!-- Slider Navigation Arrows -->
+      <button class="slider-arrow arrow-left" id="prev-slide" aria-label="Previous slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white"
+          stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <button class="slider-arrow arrow-right" id="next-slide" aria-label="Next slide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white"
+          stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Mouse Scroll Indicator -->
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="container grid-2">
+        <div class="about-text-content">
+          <div class="section-tag reveal-text">
+            <i data-lucide="info"></i> WHO WE ARE
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            20 Years of Powering <br /><span class="glow-text">Global Industries</span>
+          </h2>
+          <p class="section-desc reveal-text delay-2">
+            AIXIONIS is a premier North American engineering partner with a
+            global reach. We combine premium product supply, certified LV/MV
+            electrical expertise, and cutting-edge automation technology into
+            one trusted relationship.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item reveal-left delay-3">
+              <div class="icon-wrap"><i data-lucide="shield-check"></i></div>
+              <div>
+                <h4>NETA Certified Expertise</h4>
+                <p>
+                  Commissioning engineers validating compliance to NETA, IEC,
+                  and IEEE standards.
+                </p>
+              </div>
+            </div>
+            <div class="highlight-item reveal-left delay-4">
+              <div class="icon-wrap"><i data-lucide="cpu"></i></div>
+              <div>
+                <h4>Future-Proof PLC & SCADA</h4>
+                <p>
+                  Platform-agnostic solutions integrating Siemens,
+                  Allen-Bradley, and Schneider architectures.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-counter-grid reveal-text delay-5">
+            <div class="stat-card">
+              <span class="stat-num" data-val="20">0</span><span class="stat-plus">+</span>
+              <p>Years Industry Experience</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-val="3">0</span>
+              <p>Continental Offices</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num" data-val="100">0</span><span class="stat-plus">%</span>
+              <p>Project Safety Record</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-wrap reveal-right delay-2">
+          <div class="glowing-border-glow"></div>
+          <div class="about-img-box">
+            <img src="assets/electrical.png" alt="Industrial electrical switchgear" class="about-main-img"
+              loading="lazy" />
+
+            <div class="floating-badge badge-top-right">
+              <i data-lucide="zap"></i>
+              <span>LV/MV Engineering</span>
+            </div>
+
+            <div class="floating-badge badge-bottom-left">
+              <i data-lucide="activity"></i>
+              <span>24/7 Automated Safety</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities Showcase (Tabs) -->
+    <section id="capabilities" class="capabilities-section scroll-reveal">
+      <div class="container">
+        <div class="section-header center-align">
+          <div class="section-tag reveal-text">
+            <i data-lucide="layers"></i> PORTFOLIO AT A GLANCE
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            Our Complete Capabilities
+          </h2>
+          <p class="section-subtitle reveal-text delay-2">
+            Delivering end-to-end electrical, testing, and automation systems
+            across manufacturing, utilities, and commercial facilities.
+          </p>
+        </div>
+
+        <!-- Tabs Navigation -->
+        <div class="tabs-nav reveal-text delay-3" id="capabilities-tabs">
+          <button class="tab-btn active" data-tab="supply">
+            <i data-lucide="shopping-bag"></i>
+            <span>Electrical Supply</span>
+          </button>
+          <button class="tab-btn" data-tab="services">
+            <i data-lucide="wrench"></i>
+            <span>Testing & Commissioning</span>
+          </button>
+          <button class="tab-btn" data-tab="plc">
+            <i data-lucide="cpu"></i>
+            <span>PLC Automation</span>
+          </button>
+          <button class="tab-btn" data-tab="scada">
+            <i data-lucide="monitor"></i>
+            <span>SCADA & AI Solutions</span>
+          </button>
+        </div>
+
+        <!-- Tabs Panels Wrapper -->
+        <div class="tabs-content-container">
+          <!-- Tab 1: Electrical Supply -->
+          <div class="tab-panel active" id="tab-supply">
+            <div class="grid-2">
+              <div class="tab-text">
+                <h3>Premium Brands & Distribution</h3>
+                <p class="tab-intro">
+                  As an authorized dealer and stockist, we supply NEMA/NEC
+                  compliant products engineered for reliability and safety
+                  compliance across all voltage classes.
+                </p>
+                <ul class="tab-bullets">
+                  <li>
+                    <strong>Eaton / GE USA Products:</strong> Full range of
+                    molded case, miniature, and air circuit breakers,
+                    fusible/non-fusible safety switches, and power
+                    distribution busways.
+                  </li>
+                  <li>
+                    <strong>LuxeLED Commercial Lighting:</strong>
+                    Energy-efficient commercial and industrial lighting
+                    fixtures delivering up to 70% energy savings and a 50,000+
+                    hour rated lifespan.
+                  </li>
+                  <li>
+                    <strong>Mennekes Germany:</strong> Robust Weatherproof
+                    IP44/IP67 plugs and receptacles for demanding environments
+                    (16A to 125A range).
+                  </li>
+                </ul>
+                <div class="content-image-panel">
+                  <img src="assets/tab_electrical_supply.png" alt="Industrial electrical supply warehouse" />
+                </div>
+              </div>
+              <div class="tab-features-grid">
+                <div class="feature-mini-card">
+                  <i data-lucide="shield-alert"></i>
+                  <h4>Safety switches</h4>
+                  <p>Motor disconnect & branch protection</p>
+                </div>
+                <div class="feature-mini-card">
+                  <i data-lucide="sun"></i>
+                  <h4>LuxeLED Fixtures</h4>
+                  <p>Compatible with smart sensors & controllers</p>
+                </div>
+                <div class="feature-mini-card">
+                  <i data-lucide="droplet-off"></i>
+                  <h4>IP67 Connectors</h4>
+                  <p>Mennekes dust & water resistant plugs</p>
+                </div>
+                <div class="feature-mini-card">
+                  <i data-lucide="grid"></i>
+                  <h4>Distribution Boards</h4>
+                  <p>Panelboards and switchboards</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 2: Testing & Commissioning -->
+          <div class="tab-panel" id="tab-services">
+            <div class="grid-2">
+              <div class="tab-text">
+                <h3>LV & MV Commissioning (Up to 36kV)</h3>
+                <p class="tab-intro">
+                  Our field service teams are certified to inspect, test, and
+                  commission distribution equipment ensuring safety and
+                  compliance from day one.
+                </p>
+                <div class="commissioning-steps">
+                  <div class="c-step">
+                    <span class="step-num">1</span>
+                    <div>
+                      <h5>Pre-Commissioning Inspection</h5>
+                      <p>
+                        Visual inspection, insulation resistance checks, and
+                        equipment verification before energization.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="c-step">
+                    <span class="step-num">2</span>
+                    <div>
+                      <h5>Functional Testing</h5>
+                      <p>
+                        Relay coordination checks, trip testing, power factor
+                        correction validation, and protection scheme
+                        verification.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="c-step">
+                    <span class="step-num">3</span>
+                    <div>
+                      <h5>Commissioning & Handover</h5>
+                      <p>
+                        Full system energization, load testing, comprehensive
+                        test reporting, and as-built documentation delivery.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="content-image-panel">
+                  <img src="assets/tab-commissioning.png" alt="Engineer performing high voltage transformer diagnostic testing" />
+                </div>
+              </div>
+              <div class="tab-services-list">
+                <div class="voltage-card">
+                  <h4>Low Voltage (up to 1kV)</h4>
+                  <ul>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Switchboards &
+                      distribution panels
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Motor control
+                      centers (MCCs)
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Automatic transfer
+                      switches (ATS)
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> UPS & battery
+                      backup systems
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> VFDs and soft
+                      starters
+                    </li>
+                  </ul>
+                </div>
+                <div class="voltage-card">
+                  <h4>Medium Voltage (1kV – 36kV)</h4>
+                  <ul>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Ring Main Units
+                      (RMUs)
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> MV Switchgear &
+                      vacuum circuit breakers
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Power &
+                      distribution transformers
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> Protection relays
+                      (overcurrent, differential)
+                    </li>
+                    <li>
+                      <i data-lucide="check-circle-2"></i> High-potential
+                      (HiPot), VLF, and Tan-Delta cable testing
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 3: PLC Automation -->
+          <div class="tab-panel" id="tab-plc">
+            <div class="grid-2">
+              <div class="tab-text">
+                <h3>Intelligence on the Factory Floor</h3>
+                <p class="tab-intro">
+                  We design and implement Programmable Logic Controller (PLC)
+                  programs that improve throughput, reduce downtime, and
+                  enable seamless SCADA integration.
+                </p>
+                <div class="plc-architectures">
+                  <div class="arch-card">
+                    <i data-lucide="repeat"></i>
+                    <h4>Process Automation</h4>
+                    <p>
+                      Timing, sequencing, and complex interlocking logic for
+                      chemical, water, and manufacturing lines.
+                    </p>
+                  </div>
+                  <div class="arch-card">
+                    <i data-lucide="settings-2"></i>
+                    <h4>Motor & Drive Control</h4>
+                    <p>
+                      Coordinate motors, conveyors, pumps, and VFDs through
+                      centralized PLC logic.
+                    </p>
+                  </div>
+                  <div class="arch-card">
+                    <i data-lucide="shield-alert"></i>
+                    <h4>Safety PLC Integration</h4>
+                    <p>
+                      Deploy SIL-compliant safety-rated PLCs under IEC 61508
+                      for emergency shutdown systems (ESD).
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="plc-partners-branding">
+                <div class="content-image-panel">
+                  <img src="assets/tab_plc_hw.png" alt="Industrial PLC Automation Control Panel" />
+                </div>
+                <h4>Supported Architectures</h4>
+                <div class="branding-logos">
+                  <div class="brand-item">Siemens TIA Portal</div>
+                  <div class="brand-item">Rockwell Studio 5000</div>
+                  <div class="brand-item">Schneider EcoStruxure</div>
+                  <div class="brand-item">
+                    Modbus / Profinet / EtherNet/IP
+                  </div>
+                </div>
+                <div class="mockup-screen plc-code-mockup">
+                  <div class="mockup-header">
+                    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                    <span class="mockup-title">ladder_logic.xml</span>
+                  </div>
+                  <pre class="mockup-code">
+<code>[Start_Btn]----( )----[Run_Permissive]
+[E-Stop_OK]----|
+[Run_Permissive]--[Temp_Sens]--(M1_Start)
+                  &lt;Safe Range&gt;</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab 4: SCADA & AI Solutions -->
+          <div class="tab-panel" id="tab-scada">
+            <div class="grid-2">
+              <div class="tab-text">
+                <h3>Real-Time Visibility, Anywhere</h3>
+                <p class="tab-intro">
+                  SCADA monitoring solutions that give facility managers
+                  complete visibility over active assets, sensor telemetry,
+                  and historical alarm logs.
+                </p>
+                <ul class="tab-bullets">
+                  <li>
+                    <strong>Field Devices Integration:</strong> Collect data
+                    from sensors, actuators, and smart switches in real-time.
+                  </li>
+                  <li>
+                    <strong>Centralized Communication:</strong> Industrial
+                    networks passing data over secure Modbus, OPC UA, or MQTT
+                    protocols.
+                  </li>
+                  <li>
+                    <strong>Artificial Intelligence Modules:</strong> Predict
+                    pump or transformer failures before they happen through
+                    temperature anomaly detection.
+                  </li>
+                  <li>
+                    <strong>Operator HMI Dashboards:</strong> Web-based panels
+                    and instant supervisor alerts on mobile.
+                  </li>
+                </ul>
+              </div>
+              <div class="scada-mockup-graphic">
+                <div class="content-image-panel">
+                  <img src="assets/tab_scada_room.png" alt="High-tech Industrial SCADA Control Room" />
+                </div>
+                <div class="flow-chart">
+                  <div class="flow-node">Field Sensors</div>
+                  <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                  </div>
+                  <div class="flow-node">PLC Controllers</div>
+                  <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                  </div>
+                  <div class="flow-node highlight">AI SCADA Gateway</div>
+                  <div class="flow-arrow">
+                    <i data-lucide="arrow-right"></i>
+                  </div>
+                  <div class="flow-node">HMI Dashboard</div>
+                </div>
+                <div class="scada-preview-badge">
+                  <i data-lucide="trending-up"></i>
+                  <span>SCADA simulation section below!</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Protection System (PPS) Section -->
+    <section id="pps-system" class="pps-section scroll-reveal">
+      <div class="container">
+        <div class="section-header center-align">
+          <div class="section-tag reveal-text">
+            <i data-lucide="heart-handshake"></i> INDUSTRIAL WORKER SAFETY
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            Personal Protection System (PPS)
+          </h2>
+          <p class="section-subtitle reveal-text delay-2">
+            An integrated safety technology platform designed to monitor,
+            detect, and respond to hazardous conditions surrounding individual
+            field workers in real time.
+          </p>
+        </div>
+
+        <!-- Step-by-Step PPS Flow -->
+        <div class="pps-flow-grid">
+          <div class="pps-flow-step reveal-text delay-1" data-step="1">
+            <div class="step-badge">01</div>
+            <div class="step-icon"><i data-lucide="alert-triangle"></i></div>
+            <h4>Detect Hazard</h4>
+            <p>
+              Smart Wearable Tag monitors worker gas exposure, body
+              temperature, and fall/lone worker status.
+            </p>
+          </div>
+
+          <div class="pps-flow-step reveal-text delay-2" data-step="2">
+            <div class="step-badge">02</div>
+            <div class="step-icon"><i data-lucide="radio"></i></div>
+            <h4>Send Alert</h4>
+            <p>
+              Wearable instantly transmits hazard metrics to nearest Wireless
+              Gateway via LoRa / Zigbee.
+            </p>
+          </div>
+
+          <div class="pps-flow-step reveal-text delay-3" data-step="3">
+            <div class="step-badge">03</div>
+            <div class="step-icon"><i data-lucide="cpu"></i></div>
+            <h4>SCADA Response</h4>
+            <p>
+              Central server maps coordinates and triggers automated machine
+              interlocks or plant isolation.
+            </p>
+          </div>
+
+          <div class="pps-flow-step reveal-text delay-4" data-step="4">
+            <div class="step-badge">04</div>
+            <div class="step-icon"><i data-lucide="bell-ring"></i></div>
+            <h4>Notify Supervisors</h4>
+            <p>
+              Supervisors receive real-time location details on HMI dashboards
+              and pushes to mobile devices.
+            </p>
+          </div>
+        </div>
+
+        <!-- PPS Hardware Components Grid -->
+        <div class="grid-3 pps-components">
+          <div class="glass-card component-card reveal-img delay-2" role="article">
+            <div class="comp-icon-box"><i data-lucide="hard-hat"></i></div>
+            <h3>Smart Wearable Tag</h3>
+            <p>
+              Rugged, IP67-rated intrinsically safe tag worn on hard hats or
+              vests. Monitors gas exposure, ambient temperature, proximity to
+              restricted zones, fall detection, and man-down status.
+            </p>
+            <span class="comp-tag">Intrinsically Safe Certified</span>
+          </div>
+
+          <div class="glass-card component-card reveal-img delay-3">
+            <div class="comp-icon-box"><i data-lucide="wifi"></i></div>
+            <h3>Wireless Gateway</h3>
+            <p>
+              Fixed at strategic facility points. Receives real-time data from
+              tags and relays it to the local SCADA historian server via
+              Ethernet, Wi-Fi, or cellular 4G/LTE connectivity.
+            </p>
+            <span class="comp-tag">Zigbee & LoRa Mesh</span>
+          </div>
+
+          <div class="glass-card component-card reveal-img delay-4">
+            <div class="comp-icon-box"><i data-lucide="monitor"></i></div>
+            <h3>Central Monitoring HMI</h3>
+            <p>
+              Operator console displaying live worker coordinates mapped to
+              floor plans, active alarm queues, historic data tracking, and
+              automated machinery interlock override controls.
+            </p>
+            <span class="comp-tag">Unified Operator Panel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulated SCADA Dashboard Section (The "WOW" Feature) -->
+    <section id="live-scada" class="scada-section scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag reveal-text">
+            <i data-lucide="activity"></i> INTERACTIVE SIMULATION
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            Aixionis HMI SCADA Dashboard
+          </h2>
+          <p class="section-subtitle reveal-text delay-2">
+            Experience a simulated real-time view of our Personal Protection
+            System (PPS) and plant automation monitoring dashboard.
+          </p>
+        </div>
+
+        <div class="scada-grid">
+          <!-- HMI Controls & Telemetry -->
+          <div class="scada-panel telemetry-panel reveal-left delay-2">
+            <div class="panel-header">
+              <h3>SYSTEM TELEMETRY</h3>
+              <span class="system-status connected" id="system-status-indicator">
+                <span class="status-pulse"></span> SYSTEM ONLINE
+              </span>
+            </div>
+
+            <div class="telemetry-grid">
+              <div class="tel-card">
+                <span class="tel-label">Workers Monitored</span>
+                <span class="tel-val" id="telemetry-workers">42</span>
+              </div>
+              <div class="tel-card" style="position: relative; overflow: hidden;">
+                <span class="tel-label">Ambient Gas Avg (PPM)</span>
+                <!-- Live Chart.js Canvas -->
+                <div style="height: 50px; width: 100%; margin-top: auto;">
+                  <canvas id="gasChart"></canvas>
+                </div>
+              </div>
+              <div class="tel-card">
+                <span class="tel-label">Active Alerts</span>
+                <span class="tel-val alert-num-val" id="telemetry-alerts">0</span>
+              </div>
+              <div class="tel-card">
+                <span class="tel-label">HV Substation Voltage</span>
+                <span class="tel-val" id="telemetry-voltage">13.8 kV</span>
+              </div>
+            </div>
+
+            <div class="panel-actions">
+              <h4>SIMULATOR CONTROLS</h4>
+              <div class="controls-btn-group">
+                <button class="btn btn-control" id="btn-simulate-hazard">
+                  <i data-lucide="alert-triangle"></i> Simulate Hazard Event
+                </button>
+                <button class="btn btn-control btn-ack disabled" id="btn-ack-alert">
+                  <i data-lucide="check-square"></i> Acknowledge Alerts
+                </button>
+                <button class="btn btn-control" id="btn-toggle-scan">
+                  <i data-lucide="refresh-cw"></i> Pause Telemetry Scan
+                </button>
+              </div>
+            </div>
+
+            <div class="event-log-box">
+              <h4>SYSTEM EVENT LOG (REAL-TIME)</h4>
+              <div class="event-log-list" id="event-log-list">
+                <div class="log-entry system">
+                  <span class="log-time">[14:15:02]</span> System initialized.
+                  Scan rate: 1.5s.
+                </div>
+                <div class="log-entry info">
+                  <span class="log-time">[14:15:05]</span> Wireless gateway
+                  GW-101 connected.
+                </div>
+                <div class="log-entry info">
+                  <span class="log-time">[14:15:10]</span> Substation HV-01
+                  voltage normal at 13.8kV.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floor Plan Map & Alarms -->
+          <div class="scada-panel map-panel reveal-right delay-2">
+            <div class="panel-header">
+              <h3>FACILITY HAZARD GRID (SUBSTATION ZONE B)</h3>
+              <div class="map-legend">
+                <span class="legend-item"><span class="dot green"></span> Active Worker</span>
+                <span class="legend-item"><span class="dot red"></span> Hazard zone</span>
+              </div>
+            </div>
+
+            <div class="substation-grid-container">
+              <!-- Grid background representing rooms -->
+              <div class="substation-room room-1">Substation 1</div>
+              <div class="substation-room room-2">Control Room</div>
+              <div class="substation-room room-3">Switchgear Hall</div>
+              <div class="substation-room room-4">Transformer Yard</div>
+
+              <!-- Worker Nodes (Dynamic dots) -->
+              <div class="worker-node w-1" style="top: 25%; left: 30%" data-worker="John Doe" data-id="W-12"></div>
+              <div class="worker-node w-2" style="top: 40%; left: 70%" data-worker="Sarah Smith" data-id="W-07"></div>
+              <div class="worker-node w-3" style="top: 75%; left: 15%" data-worker="Ahmed Khan" data-id="W-23"></div>
+              <div class="worker-node w-4" style="top: 60%; left: 50%" data-worker="Carlos Gomez" data-id="W-19"></div>
+
+              <!-- Substation Gateways -->
+              <div class="gateway-node g-1" style="top: 15%; left: 85%" title="Gateway GW-101">
+                <i data-lucide="antenna"></i>
+              </div>
+              <div class="gateway-node g-2" style="top: 85%; left: 45%" title="Gateway GW-102">
+                <i data-lucide="antenna"></i>
+              </div>
+
+              <!-- Hazard Alert Box overlay -->
+              <div class="hazard-overlay" id="hazard-notification">
+                <div class="overlay-content">
+                  <i data-lucide="alert-octagon"></i>
+                  <div>
+                    <h3>CRITICAL ALARM TRIGGERED</h3>
+                    <p id="hazard-text">
+                      Worker Ahmed Khan (W-23) - Gas Threshold Exceeded (55
+                      PPM) - Substation Zone B
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel Footer Hover tooltip -->
+            <div class="panel-footer" id="node-info-tooltip">
+              <i data-lucide="info"></i> Hover over a gold worker dot to view
+              personnel telemetry details.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Offices / Locations & Contact Section -->
+    <section id="offices" class="offices-section scroll-reveal">
+      <div class="container">
+        <div class="section-header center-align">
+          <div class="section-tag reveal-text">
+            <i data-lucide="globe"></i> GLOBAL PRESENCE
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            Our International Offices
+          </h2>
+          <p class="section-subtitle reveal-text delay-2">
+            Providing rapid mobilization and technical support across three
+            continents.
+          </p>
+        </div>
+
+        <div class="grid-3 offices-grid">
+          <!-- USA -->
+          <div id="usa-operations" class="glass-card office-card reveal-img delay-1">
+            <div class="office-hero-img">
+              <img src="assets/office-texas.png" alt="Texas Operations Skyline" />
+            </div>
+            <div class="office-body-wrap">
+              <div class="office-header">
+                <i data-lucide="building-2"></i>
+                <h3>United States (USA)</h3>
+              </div>
+              <div class="office-body">
+                <p class="office-address">
+                  <strong>Aixionis USA Head Office</strong><br />
+                  14322 Sandy Ripple Court,<br />
+                  Sugar Land, Texas, 77498
+                </p>
+                <ul class="office-contacts">
+                  <li><i data-lucide="phone"></i> +1 (281) 555-0198</li>
+                  <li><i data-lucide="mail"></i> usa@aixionis.com</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Canada -->
+          <div id="canada-operations" class="glass-card office-card reveal-img delay-2">
+            <div class="office-hero-img">
+              <img src="assets/office-edmonton.png" alt="Edmonton Operations Skyline" />
+            </div>
+            <div class="office-body-wrap">
+              <div class="office-header">
+                <i data-lucide="building-2"></i>
+                <h3>Canada</h3>
+              </div>
+              <div class="office-body">
+                <p class="office-address">
+                  <strong>Aixionis Canada Branch</strong><br />
+                  10043 - 108 Street NW,<br />
+                  Edmonton, AB, T5J 3S7
+                </p>
+                <ul class="office-contacts">
+                  <li><i data-lucide="phone"></i> +1 (780) 555-0143</li>
+                  <li><i data-lucide="mail"></i> canada@aixionis.com</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Saudi Arabia -->
+          <div id="jeddah-operations" class="glass-card office-card reveal-img delay-3">
+            <div class="office-hero-img">
+              <img src="assets/office-jeddah.png" alt="Jeddah Operations Skyline" />
+            </div>
+            <div class="office-body-wrap">
+              <div class="office-header">
+                <i data-lucide="building-2"></i>
+                <h3>Saudi Arabia</h3>
+              </div>
+              <div class="office-body">
+                <p class="office-address">
+                  <strong>Aixionis Middle East Office</strong><br />
+                  3340 Quartz Building, Al Cornish St,<br />
+                  Ash Shati, Jeddah, 23511
+                </p>
+                <ul class="office-contacts">
+                  <li><i data-lucide="phone"></i> +966 (12) 555-3340</li>
+                  <li><i data-lucide="mail"></i> ksa@aixionis.com</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="container grid-2">
+        <div class="contact-info">
+          <div class="section-tag reveal-text">
+            <i data-lucide="phone-call"></i> GET IN TOUCH
+          </div>
+          <h2 class="section-title reveal-text delay-1">
+            Ready to Discuss <br /><span class="glow-text">Your Project?</span>
+          </h2>
+          <p class="section-desc reveal-text delay-2">
+            Partner with Aixionis for industrial electrical supply, automation
+            system design, testing operations, or personal safety tracking.
+          </p>
+
+          <div class="contact-methods">
+            <div class="c-method reveal-left delay-3">
+              <i data-lucide="mail"></i>
+              <div>
+                <h4>General Queries</h4>
+                <p>info@aixionis.com</p>
+              </div>
+            </div>
+            <div class="c-method reveal-left delay-4">
+              <i data-lucide="life-buoy"></i>
+              <div>
+                <h4>Technical Support (Clients Only)</h4>
+                <p>support@aixionis.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="content-image-panel reveal-up delay-5">
+            <img src="assets/contact_office.png" alt="Aixionis Engineering Headquarters" />
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="glass-card contact-form-card reveal-right delay-2">
+          <form id="contact-form" action="#" class="contact-form">
+            <div class="form-group form-floating">
+              <input type="text" id="form-name" placeholder=" " required />
+              <label for="form-name">Full Name</label>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group form-floating">
+                <input type="email" id="form-email" placeholder=" " required />
+                <label for="form-email">Email Address</label>
+              </div>
+              <div class="form-group form-floating">
+                <input type="tel" id="form-phone" placeholder=" " />
+                <label for="form-phone">Phone Number</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-service">Required Service</label>
+              <select id="form-service">
+                <option value="supply">
+                  Electrical Supply (Eaton/GE/Mennekes)
+                </option>
+                <option value="commissioning">
+                  LV/MV Testing & Commissioning
+                </option>
+                <option value="plc">PLC Control Automation</option>
+                <option value="scada">SCADA & AI Safety solutions</option>
+                <option value="pps">
+                  Personal Protection Wearable Tags (PPS)
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group form-floating">
+              <textarea id="form-msg" rows="4" placeholder=" " required></textarea>
+              <label for="form-msg">Project Description</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="btn-submit-form"
+              aria-label="Submit contact form">
+              <i data-lucide="send"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo-wrap">
+          <img src="assets/Logo_New_Transparent.png" alt="Aixionis Logo" class="brand-logo-img footer-logo-img"
+            loading="lazy" />
+        </a>
+        <p class="footer-desc">
+          Powering the industries that power the world. NETA-certified
+          commissioning, industrial PLC/SCADA automation, and wearable
+          personnel safety technology.
+        </p>
+        <div class="social-icons">
+          <a href="#" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z">
+              </path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Github">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Offerings</h4>
+        <a href="#capabilities">Electrical Supply</a>
+        <a href="#capabilities">Testing & Commissioning</a>
+        <a href="#capabilities">PLC Automation</a>
+        <a href="#capabilities">SCADA Solutions</a>
+        <a href="#pps-system">Personal Protection Tags</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="#about">About Us</a>
+        <a href="#offices">Global Offices</a>
+        <a href="#contact">Careers</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Substation Newsletter</h4>
+        <p>
+          Get quarterly updates on electrical engineering standards and
+          industrial safety safety guidelines.
+        </p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="email@company.com" required aria-label="Email Address" />
+          <button type="submit" aria-label="Subscribe">
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AIXIONIS Company. All rights reserved.</p>
+      <div class="bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Compliance Certifications</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="btn-back-to-top" class="btn-back-to-top" aria-label="Back to Top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- JavaScript Main Script -->
+  <script src="scripts/main.js"></script>
+</body>
+
+</html>
